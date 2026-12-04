@@ -159,6 +159,6 @@ Upon vacating the runway, the Tower controller will instruct the aircraft to fol
 ![Loading](imgs/yellow.png)
 
 ##### 3.2.5.2 35/36 Configuration
-![Loading](imgs/35sro.png)
+![Loading](imgs/33.png)
 ##### 3.2.5.3 17/18 Configuration
-![Loading](imgs/17sro.png)
+![Loading](imgs/15.png)
