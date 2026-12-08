@@ -42,7 +42,7 @@ An IFR clearance shall contain:
 In Gassim, the standard GACA phrasesology is used. For IFR Clearances, the following phrasesolgy must strictly be adhered to.
 > **Pilot:** _"SVA1024, Stand 2, A320, requesting IFR clearance to Riyadh"_
 
-> **GMP:** _"SVA1024, Cleared Riyadh as filed, Expect radar vectors after departure, flight planned route, Runway 33, Initial Climb 5000ft, SQWK XXXX"_
+> **GMP:** _"SVA1024, Cleared Riyadh via G662 SIVIS, Maintain runway heading after departure, maintain 5000ft, SQWK XXXX"_
 
 <p style="text-align: center; font-weight: bold; font-style: italic;">
   --------------------------------------------------------------Pilot Readbacks--------------------------------------------------------------
@@ -68,7 +68,7 @@ If a traffic files an invalid route, they shall be informed by GMP of such as so
 ##### 2.2.3.1 Rerouting by voice
 GMP may use the following phrasesolgy to reroute traffic.
 
-> **GMP:** _"SVA1024, Cleared Riyadh, Expect radar vectors after departure, flight planned route, Runway 33, Initial Climb 5000ft, SQWK XXXX"_
+> **GMP:** _"SVA1024, Cleared Riyadh via G662 SIVIS, flight planned route, Maintain runway heading after departure, Initial Climb 5000ft, SQWK XXXX"_
 
 Altough this is allowed, it consumes time on frequency which maybe needed for other traffic on the frequency. Therefore, Rerouting by Private Message is preferred.
 
