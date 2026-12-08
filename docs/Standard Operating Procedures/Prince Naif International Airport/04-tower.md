@@ -25,18 +25,12 @@ Figure 2. - Aerodrome DAOR
 </p>
 
 ### 2.1. Airspace
-**Prince Naif bin Abdulaziz International Airport (OEGS)** Control Zone (CTR) is Class D airspace and is centered around the aerodrome. Its ceiling is 5500ft MSL and has a radius of 10NM.
+**Prince Naif bin Abdulaziz International Airport (OEGS)** Control Zone (CTR) is Class D airspace and is centered around the aerodrome. Its ceiling is 4500ft MSL and has a radius of 10NM.
 
 ![Loading](imgs/twr.png#center)
 <p style="text-align: center; font-style: italic;">
 Figure 2.1 - Gassim Control Zone
 </p>
-
-### 2.2. AIR [Gassim Tower]
-**Gassim Tower [AIR]** covers all runways in the aerodrome:
-
-- 33
-- 15
 
 ---
 
@@ -61,19 +55,14 @@ In Gassim, the Preferential Runway System is in use. In conditions of slack wind
 This is the more efficent configuration, thus it is used as much as possible.
 
 !!! tip "Crosswind"
-    In the event of a direct crosswind (260 degrees) with a speed exceeding 7 knots, the following guidelines should be followed to determine the runway configuration:
+    In the event of a direct crosswind (240 degrees) with a speed exceeding 7 knots, the following guidelines should be followed to determine the runway configuration:
 
     - Check the Terminal Aerodrome Forecast (TAF) for any indications of a potential change in weather conditions that may necessitate a different runway configuration.
     - If the TAF suggests a possible shift in weather conditions that would favor an alternative configuration, select the runway configuration that aligns with the forecasted conditions.
     - However, if the TAF does not indicate any expected changes that would warrant a different configuration, default to using the 34 Configs (presumably a reference to a specific set of runway configurations).
 
 ### 3.3 Standard Runway Configuration
-At Prince Naif bin Abdulaziz International Airport, standard runway configurations for normal operations are established and ranked in order of preference. 
-
-The configurations, listed from most preferred to least preferred, are as follows:
-
-- 33 SRO
-- 15 SRO
+At Prince Naif bin Abdulaziz International Airport, standard runway configurations for normal operations are established and ranked in order of preference. Which are **33 SRO** and **15 SRO**.
 
 ---
 
@@ -115,7 +104,7 @@ Aircraft shall be cleared for take-off once adequate separation exists
 
 #### 4.1.4 Separation requirements
 
-Aircraft shall be separated on departure in compliance with standard IFR departure separation minima, standard wake turbulence separation or RE-CAT.
+Aircraft shall be separated on departure in compliance with standard IFR departure separation minima, standard wake turbulence separation.
 
 Succeeding aircraft on the same SID shall be separated by a minimum of 2 minutes.
 
@@ -144,7 +133,7 @@ closest taxiway parallel to the active runway and hand off the aircraft to Groun
 
 !!! Example
     Takeoff roll commenced 
-    > **AIR:** *"SVA123 stop immediately, I say again stop immediately. Aknowledge"*
+    > **AIR:** *"SVA123 stop immediately, I say again stop immediately. Acknowledge"*
 
     Takeoff roll not commenced
     > **AIR:** *"SVA123 hold position, cancel takeoff clearance. I say again cancel takeoff clearance, due ground crew on runway"*
@@ -185,11 +174,7 @@ At any time should a runway become unsuitable for an aircraft landing, or separa
 
 Once aircraft have acknowledged the instruction and are observed to be safely climbing away, they shall be handed off to departure control.
 
-> **AIR:** *“SVA1055, fly standard missed approach procedure, climb 6000 feet, contact Gassim Approach 119.15”*
-
-!!! info "Go around vs cancel approach"
-
-    A go-around occurs when an aircraft aborts its landing during the final approach phase after reaching the minimum descent altitude. In contrast, a "cancel approach" instruction is given when the aircraft is still in the early stages of the approach. The key difference is that during a cancel approach, air traffic control provides all the missed approach procedures in a single transmission since there is no immediate urgency. On the other hand, during a go-around, the controller instructs the aircraft to initiate the climb, and further instructions are provided once the aircraft is in the climb phase. 
+> **AIR:** *“SVA1055, fly standard missed approach procedure, climb 6000 feet, contact Gassim Approach 119.15”* 
 
 ###  4.3 VFR procedures
 #### 4.3.1. Visual Reporting Points (VRPs)
@@ -211,9 +196,7 @@ Table 4.3.1 - Gassim VRPs
     - These VRPS are not to be used as holding points.
 
 !!! caution "Pilots"
-    Kindly keep in mind that not all pilots have access to these VRPs as it is difficult to find. VFR Charts with VRPs are also not public.
-
-    The Saudi Arabian vACC is working to release a pilot briefing document for VFR.
+    Please note that VFR charts, including the VRPs, are available through Navigraph.
 
 ##### 4.3.1.1 Entry/Exit VRPs into the CTR
 As per **eAIP**, traffic must only enter/exit the Gassim Control Zone via the following VRPs:
@@ -221,7 +204,7 @@ As per **eAIP**, traffic must only enter/exit the Gassim Control Zone via the fo
 - QRAIN
 - BKRIA
 
-Clearance to enter the control zone is issued by APP.
+Clearance to enter the control zone is issued by TWR.
 
 !!! caution "Do note"
     All VFR flights shall enter Gassim CTR via this VRP and must contact the TWR 10NM prior the VRP.
@@ -244,7 +227,7 @@ All VFR Departures must exit the control zone through the entry/exit VRPs descri
 #### 4.3.3. VFR arrivals
 All VFR Arrivals must enter the control zone through the entry/exit VRPs described in section 4.3.1.1.
 
-Clearance to enter the Control Zone is issued by Approach.
+Clearance to enter the Control Zone is issued by Tower.
 
 Once the traffic has entered the control zone, further intructions to direct to a VRP or to join a downwind can be issued by tower.
 

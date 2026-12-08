@@ -14,7 +14,7 @@ toc_max_heading_level: 5
 ---
 
 ## 2. Designated Areas of Responsiblity
-**Prince Naif bin Abdulaziz International Airport (OEGS)** features one primary Ground Movement Control (SMC) position. The responsibilities and areas of control for each position are outlined as follows: 
+**Prince Naif bin Abdulaziz International Airport (OEGS)** features one primary Surface Movement Control (SMC) position. The responsibilities and areas of control for each position are outlined as follows: 
 
 
 ![Loading](imgs/gmc.png#center)
@@ -35,7 +35,6 @@ Pushback direction is based primarily on aircraft location, runway configuration
 #### 3.1.1 Apron Flow Direction
 The apron's flow direction can be determined by examining the taxiway diagrams outlined in the [GND] Ground section of this aerodrome's SOP.
 
-By looking at the entry and exit taxiways of the apron, it is very obvious what the direction that all traffic should face.
 
 |       **Apron(s)**       |           _33_          |       _15_      |
 |:------------------------:|:-----------------------:|:---------------:|
@@ -50,9 +49,12 @@ This is the default type of push-back which will normally have the aircraft stop
 
 ***Phrasesolgy:*** 
 
-> **Pilot:** _"SVA1024, Stand 4, request pushback"_
+> **Pilot:** _"SVA1024, Stand G1, request pushback"_
 
 > **SMC:** _"SVA1024, Push & Start Approved, Face South on A"_
+
+!!! note "Be careful"
+    Traffic pushing from stand G3, G4, and G5 must stay clear of taxiway A3.
 
 !!! tip "Be helpful!"
     If you wish to be helpful towards the pilots, you may give them the local QNH. This is not mandatory as the pilot acknowledged the latest ATIS which contains the QNH!
@@ -62,7 +64,7 @@ A short pushback instruction shall require the aircraft to complete the pushback
 
 ***Phrasesolgy:*** 
 
-> **Pilot:** _"SVA1024, Stand 4, requesting pushback"_
+> **Pilot:** _"SVA1024, Stand G1, requesting pushback"_
 
 > **SMC:** _"SVA1024, Short Pushback Approved, Face South on A"_
 
@@ -71,7 +73,7 @@ A long pushback instruction shall require aircraft to complete the pushback oper
 
 ***Phrasesolgy:*** 
 
-> **Pilot:** _"SVA1024, Stand 4, request pushback"_
+> **Pilot:** _"SVA1024, Stand G1, request pushback"_
 
 > **SMC:** _"SVA1024, Long Pushback Approved, Face South on A"_
 
@@ -90,7 +92,7 @@ In certain situations, conditional pushback instructions may be given when there
 
 An example of such an instruction is as follows:
 
-> **Pilot:** _"SVA1024, Stand 4, request pushback"_
+> **Pilot:** _"SVA1024, Stand G1, request pushback"_
 
 > **SMC:** _"SVA1024, Behind Flynas A320 passing from your left to right, push & start approved, face south on A. Behind"_
 
@@ -115,12 +117,12 @@ Simultaneous pushbacks from neighboring stands may be allowed if aircraft are di
 
 ### 3.2 Taxi Procedures
 #### 3.2.1 Departure Taxi Procedures
-##### 3.2.1.1 35/36 Departure Taxi Procedures
+##### 3.2.1.1 33 Departure Taxi Procedures
 |       **Apron(s)**       |   **Departure Runway**  | **Holding Point(s)** | **Apron Exit Taxiway(s)** | **Taxi via** |         **Handoff to Tower**        |
 |:------------------------:|:-----------------------:|:--------------------:|:-------------------------:|:------------:|:-----------------------------------:|
 |        **Apron G**       |        Runway 33        |           A          |             A             |       A      |              Immediate              |
 
-##### 3.2.1.2 17/18 Departure Taxi Procedures
+##### 3.2.1.2 15 Departure Taxi Procedures
 |       **Apron(s)**       |   **Departure Runway**  | **Holding Point(s)** | **Apron Exit Taxiway(s)** | **Taxi via** |         **Handoff to Tower**        |
 |:------------------------:|:-----------------------:|:--------------------:|:-------------------------:|:------------:|:-----------------------------------:|
 |        **Apron G**       |        Runway 15        |           A          |             A             |       A      |              Immediate              |
@@ -130,14 +132,12 @@ Stands are assigned by the GRPlugin in the Euroscope, but controllers should pre
 
 |       **Aprons**       |                         **Airlines**                        |
 |:----------------------:|:-----------------------------------------------------------:|
-|        G Apron         | Low cost and major international airlines (KNE,FAD,KAC,THY) |
+|        G Apron         |                     Commerical Airlines                     |
 |       G14 Apron        |                            Royal                            |
 
 #### 3.2.4  Arrival Taxi Procedures
 ##### 3.2.4.1 General Arrival Taxi Procedures
 SMC should promptly assign a stand to an aircraft as soon as it appears on the arrival list using the stand assigner in the sectorfile. This enables the Tower controller to clear the aircraft to the appropriate vacating point, allowing them to follow the Arrival Taxi Procedures outlined below.
-
-Upon vacating the runway, the Tower controller will instruct the aircraft to follow the designated ATR and provide the correct ground frequency for communication. Subsequently, the Ground controller is responsible for providing a taxi route that aligns with the prescribed taxiroutes mentioned below.
 
 ##### 3.2.4.2 33 Arrival Taxi Procedures
 |               **Type**              |    **Taxi to**   | **Vacate via** |             **Taxi via**            |   **Intermediate hold By TWR**  |
@@ -158,7 +158,7 @@ Upon vacating the runway, the Tower controller will instruct the aircraft to fol
 ###### Arrivals Flow
 ![Loading](imgs/yellow.png)
 
-##### 3.2.5.2 35/36 Configuration
+##### 3.2.5.2 33 Configuration
 ![Loading](imgs/33.png)
-##### 3.2.5.3 17/18 Configuration
+##### 3.2.5.3 15 Configuration
 ![Loading](imgs/15.png)
