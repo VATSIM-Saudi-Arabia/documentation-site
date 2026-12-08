@@ -256,7 +256,7 @@ This allows for a smooth and immediate transfer of traffic to the appropriate gr
 
     > **Pilot**: *"SVA1023, on final runway 34R"*
 
-    > **AIR**: *"SVA1023, After vacate, follow the M6X Arrival Taxi Route, winds 340 degrees 10kts, runway 34R, cleared to land"*
+    > **AIR**: *"SVA1023, After vacating, follow the M6X Arrival Taxi Route, winds 340 degrees 10kts, runway 34R, cleared to land"*
 
 #####  4.2.2.1. 34 Arrival Taxi Routes
 | **Arrival Taxi Route** | Runway |       Taxi Instructions       |     Handoff    |
