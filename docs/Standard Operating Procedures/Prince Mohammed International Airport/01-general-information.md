@@ -52,9 +52,9 @@ title: General Information
 
 ## SOPs Ammendment Record
 
-|    **SOP Type**    | **Revision** |   **Changes**   |     **Prepared By**    | **Revised and Approved By** |
-|:------------------:|:------------:|:---------------:|:----------------------:|:---------------------------:|
-| **Delivery [DEL]** |    6/2026    |    Completed    |   Muhammad - ACCSA32   |    Ismail Hassan - ACCSA1   |
-|  **Ground [GND]**  |    6/2026    |    Completed    |   Muhammad - ACCSA32   |    Ismail Hassan - ACCSA1   |
-|   **Tower [TWR]**  |    6/2026    |    Completed    |   Muhammad - ACCSA32   |    Ismail Hassan - ACCSA1   |
-| **Approach [APP]** |      --      |        --       |           --           |              --             |
+|    **SOP Type**    |  **Revision** |   **Changes**   |     **Prepared By**    | **Revised and Approved By** |
+|:------------------:|:-------------:|:---------------:|:----------------------:|:---------------------------:|
+| **Delivery [DEL]** |    01/2026    | Initial Release |    Muhammad - ACCSA4   |    Ismail Hassan - ACCSA1   |
+|  **Ground [GND]**  |    02/2026    |    Added ATRs   |    Muhammad - ACCSA4   |    Ismail Hassan - ACCSA1   |
+|   **Tower [TWR]**  |    02/2026    |    Added ATRs   |    Muhammad - ACCSA4   |    Ismail Hassan - ACCSA1   |
+| **Approach [APP]** |       --      |        --       |           --           |              --             |

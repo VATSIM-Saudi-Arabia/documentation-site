@@ -32,8 +32,8 @@ title: General Information
 |         Airspace Type         |     Airspace      | Class | Vertical Limits |  Controller  |
 | :---------------------------: | :---------------: | :---: | :-------------: | :----------: |
 |       **Control Zone**        |    Gassim CTR     |   D   |  SFC - 4500ft   |      AIR     |
-| **Terminal Maneuvering Area** |    Gassim TMA Part 1   |   C   |  3500ft - FL155 |      APP     |
-| **Terminal Maneuvering Area** |    Gassim TMA Part 2    |   C   |  5500ft - FL155 |      APP     |
+| **Terminal Maneuvering Area** | Gassim TMA Part 1 |   C   |  3500ft - FL155 |      APP     |
+| **Terminal Maneuvering Area** | Gassim TMA Part 2 |   C   |  5500ft - FL155 |      APP     |
 
 ## ATS Callsigns
 |     **Radio Callsign**      | **Logon Callsign** | **Abbreviation** | **Frequency (MHz)** |
@@ -47,7 +47,7 @@ title: General Information
 
 |    **SOP Type**    | **Revision** |   **Changes**   |     **Prepared By**    | **Revised and Approved By** |
 |:------------------:|:------------:|:---------------:|:----------------------:|:---------------------------:|
-| **Delivery [DEL]** |    01/2026   |    Initial Release    |    Muhammad - ACCSA4   |    Ismail Hassan - ACCSA1   |
-|  **Ground [GND]**  |    01/2026   |    Initial Release    |    Muhammad - ACCSA4   |    Ismail Hassan - ACCSA1   |
-|   **Tower [TWR]**  |    01/2026   |    Initial Release    |    Muhammad - ACCSA4   |    Ismail Hassan - ACCSA1   |
+| **Delivery [DEL]** |    01/2026   | Initial Release |    Muhammad - ACCSA4   |    Ismail Hassan - ACCSA1   |
+|  **Ground [GND]**  |    01/2026   | Initial Release |    Muhammad - ACCSA4   |    Ismail Hassan - ACCSA1   |
+|   **Tower [TWR]**  |    01/2026   | Initial Release |    Muhammad - ACCSA4   |    Ismail Hassan - ACCSA1   |
 | **Approach [APP]** |      --      |        --       |           --           |              --             |
