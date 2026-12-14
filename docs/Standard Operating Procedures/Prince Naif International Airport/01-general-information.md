@@ -2,7 +2,7 @@
 title: General Information
 ---
 
-**Prince Naif bin Abdulaziz International Airport** is the main airport serving the Qassim region of Saudi Arabia. Located near the city of Buraidah, it serves as an important gateway for travelers visiting the region for business, tourism, and religious purposes. The airport provides domestic flights connecting Qassim with major cities across Saudi Arabia, as well as selected international destinations. Formerly known as Qassim Regional Airport, it was renamed in honor of Prince Nayef bin Abdulaziz Al Saud.
+**Prince Naif bin Abdulaziz International Airport** is the main airport serving the Gassim region of Saudi Arabia. Located near the city of Buraidah, it serves as an important gateway for travelers visiting the region for business, tourism, and religious purposes. The airport provides domestic flights connecting Gassim with major cities across Saudi Arabia, as well as selected international destinations. Formerly known as Gassim Regional Airport, it was renamed in honor of Prince Nayef bin Abdulaziz Al Saud.
 
 ---
 ## Aerodrome Details
@@ -32,7 +32,8 @@ title: General Information
 |         Airspace Type         |     Airspace      | Class | Vertical Limits |  Controller  |
 | :---------------------------: | :---------------: | :---: | :-------------: | :----------: |
 |       **Control Zone**        |    Gassim CTR     |   D   |  SFC - 4500ft   |      AIR     |
-| **Terminal Maneuvering Area** |    Gassim TMA     |   C   |  3500ft - FL155 |      APP     |
+| **Terminal Maneuvering Area** |    Gassim TMA Part 1   |   C   |  3500ft - FL155 |      APP     |
+| **Terminal Maneuvering Area** |    Gassim TMA Part 2    |   C   |  5500ft - FL155 |      APP     |
 
 ## ATS Callsigns
 |     **Radio Callsign**      | **Logon Callsign** | **Abbreviation** | **Frequency (MHz)** |
@@ -46,7 +47,7 @@ title: General Information
 
 |    **SOP Type**    | **Revision** |   **Changes**   |     **Prepared By**    | **Revised and Approved By** |
 |:------------------:|:------------:|:---------------:|:----------------------:|:---------------------------:|
-| **Delivery [DEL]** |    10/2026   |    Completed    |    Muhammad - ACCSA4   |    Ismail Hassan - ACCSA1   |
-|  **Ground [GND]**  |    10/2026   |    Completed    |    Muhammad - ACCSA4   |    Ismail Hassan - ACCSA1   |
-|   **Tower [TWR]**  |    10/2026   |    Completed    |    Muhammad - ACCSA4   |    Ismail Hassan - ACCSA1   |
+| **Delivery [DEL]** |    01/2026   |    Initial Release    |    Muhammad - ACCSA4   |    Ismail Hassan - ACCSA1   |
+|  **Ground [GND]**  |    01/2026   |    Initial Release    |    Muhammad - ACCSA4   |    Ismail Hassan - ACCSA1   |
+|   **Tower [TWR]**  |    01/2026   |    Initial Release    |    Muhammad - ACCSA4   |    Ismail Hassan - ACCSA1   |
 | **Approach [APP]** |      --      |        --       |           --           |              --             |
