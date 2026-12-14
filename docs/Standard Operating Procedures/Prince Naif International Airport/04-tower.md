@@ -25,7 +25,7 @@ Figure 2. - Aerodrome DAOR
 </p>
 
 ### 2.1. Airspace
-**Prince Naif bin Abdulaziz International Airport (OEGS)** Control Zone (CTR) is Class D airspace and is centered around the aerodrome. Its ceiling is 4500ft MSL and has a radius of 10NM.
+**Prince Naif bin Abdulaziz International Airport (OEGS)** Control Zone (CTR) is Class D airspace and is centered around the aerodrome. Its ceiling is 4500ft AMSL and has a radius of 10NM.
 
 ![Loading](imgs/twr.png#center)
 <p style="text-align: center; font-style: italic;">
@@ -106,7 +106,7 @@ Aircraft shall be cleared for take-off once adequate separation exists
 
 Aircraft shall be separated on departure in compliance with standard IFR departure separation minima, standard wake turbulence separation.
 
-Succeeding aircraft on the same SID shall be separated by a minimum of 2 minutes.
+Traffic departing on the same airway must be separated by atleast 2 minutes.
 
 VFR aircraft may be instructed to maintain visual separation with preceding aircraft and given a take-off clearance if no wake turbulence separation minima exists.
 
@@ -143,8 +143,8 @@ closest taxiway parallel to the active runway and hand off the aircraft to Groun
 
 |    **Runway**   |     **Exit points**     |
 |:---------------:|:-----------------------:|
-|        33       |            A2           |
-|        15       |            A1           |
+|        33       |            A3           |
+|        15       |            A2           |
 <p style="text-align: center; font-style: italic;">
 Table 4.2.1 - Preferred exit points
 </p>
@@ -229,7 +229,7 @@ All VFR Arrivals must enter the control zone through the entry/exit VRPs describ
 
 Clearance to enter the Control Zone is issued by Tower.
 
-Once the traffic has entered the control zone, further intructions to direct to a VRP or to join a downwind can be issued by tower.
+Once the aircraft has entered the Control Zone, Tower may issue further instructions, such as proceeding to a designated VRP or joining the downwind.
 
 #### 4.3.4. VFR circuits
 

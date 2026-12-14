@@ -53,8 +53,13 @@ This is the default type of push-back which will normally have the aircraft stop
 
 > **SMC:** _"SVA1024, Push & Start Approved, Face South on A"_
 
-!!! note "Be careful"
-    Traffic pushing from stand G3, G4, and G5 must stay clear of taxiway A3.
+**Traffic departing from stands G3, G4, and G5 must remain clear of taxiway A3. Accordingly, these aircraft must be issued a “STAY CLEAR” clearance.**
+
+***Phrasesolgy:*** 
+
+> **Pilot:** _"SVA1024, Stand G4, request pushback"_
+
+> **SMC:** _"SVA1024, Push & Start Approved, Face South on A, Stay Clear of A3"_
 
 !!! tip "Be helpful!"
     If you wish to be helpful towards the pilots, you may give them the local QNH. This is not mandatory as the pilot acknowledged the latest ATIS which contains the QNH!
