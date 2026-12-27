@@ -39,10 +39,13 @@ An IFR clearance shall contain:
 -   Assigned SSR code
 
 #### 2.2.1 Phraseology
-In Jazan, the standard GACA phrasesology is used. For IFR Clearances, the following phrasesolgy must strictly be adhered to.
-> **Pilot:** _"SVA1024, Stand 2, A320, requesting IFR clearance to Jeddah"_
+At Jazan, standard GACA phraseology is used. As there are no published SIDs, the IFR clearance must include the initial airway and waypoint.
 
-> **GMP:** _"SVA1024, Cleared Jeddah as filed, Expect radar vectors after departure, flight planned route, Runway 33, Initial Climb 3000ft, SQWK XXXX"_
+The following phraseology must be strictly adhered to when issuing IFR clearances.
+
+> **Pilot:** _"SVA1024, Stand 4, A320, requesting IFR clearance to Jeddah"_
+
+> **GMP:** _"SVA1024, Cleared Jeddah via L677 LUBAL, Maintain runway heading after departure, maintain 3000ft, SQWK XXXX"_
 
 <p style="text-align: center; font-weight: bold; font-style: italic;">
   --------------------------------------------------------------Pilot Readbacks--------------------------------------------------------------
@@ -55,10 +58,14 @@ In Jazan, the standard GACA phrasesology is used. For IFR Clearances, the follow
 
 #### 2.2.2 Departure Procedures
 ##### 2.2.2.1 Radar Departure
-Jazan does not have any published Standard Instrument Departures (SIDs). Instead, Delivery will inform to expect radar vectors to departing aircraft and will then be provided radar vectors from Jazan Approach after departure.
+Jazan does not have any published Standard Instrument Departures (SIDs). 
+
+Instead, traffic will follow the standard radar departure procedure shown below.
+
+![Loading](imgs/rdr.png#center)
 
 !!! info "Initial Climb"
-    In Jazan, regardless of the specific runway chosen, all departures should be assigned an initial climb of **3000 feet**.
+    In Jazan, regardless of the specific runway chosen, all departures should be assigned an initial climb of **3000 feet** as per the radar departure procedure.
 
 #### 2.2.3 Rerouting Traffic
 The responsibility of ensuring that all aircraft have the accurate and realistic route lies with the GMP. The GMP should utilize the RouteChecker tool for this purpose.
@@ -68,7 +75,7 @@ If a traffic files an invalid route, they shall be informed by GMP of such as so
 ##### 2.2.3.1 Rerouting by voice
 GMP may use the following phrasesolgy to reroute traffic.
 
-> **GMP:** _"SVA1024, Cleared Jeddah, Expect radar vectors after departure, flight planned route, Runway 33, Initial Climb 3000ft, SQWK XXXX"_
+> **GMP:** _"SVA1024, Cleared Jeddah via L677 LUBAL, flight planned route, Maintain runway heading after departure, Initial Climb 3000ft, SQWK XXXX"_
 
 Altough this is allowed, it consumes time on frequency which maybe needed for other traffic on the frequency. Therefore, Rerouting by Private Message is preferred.
 
@@ -97,7 +104,7 @@ GMP is responsible for issuing VFR Clearances as well. Prior to issuing a VFR Cl
     Jet engine aircraft must receive clearance to conduct circuits maintaining ***1500/2000 feet***.
 
 ##### 2.3.1.1 Phrasesolgy
-> **GMP:** _"HAZAZ, Cleared VFR Circuits, Runway 33, Make a right hand circuit, climb to 1500ft, SQWK XXXX"_
+> **GMP:** _"HAZAZ, Cleared VFR Circuits, Runway 33, Make a right hand circuit, climb 1500ft, SQWK XXXX"_
 
 <p style="text-align: center; font-weight: bold; font-style: italic;">
   --------------------------------------------------------------Pilot Readbacks--------------------------------------------------------------
@@ -109,8 +116,6 @@ GMP is responsible for issuing VFR Clearances as well. Prior to issuing a VFR Cl
 Any VFR aircraft leaving the control zone at Jazan is considered to be engaging in cross-country VFR flight.
 
 Prior to granting clearance for cross-country VFR traffic, coordination with the AIR and APP is required.
-
-There are no specific restrictions, designated VFR routes, or prescribed exit points for VFR departures leaving the control zone at Jazan.
 
 !!! info "Do note"
     VFR Crosscountry traffic are considered as departures and shall depart from the active departure runway unless needed otherwise by AIR.

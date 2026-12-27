@@ -16,8 +16,8 @@ title: General Information
 ### Runway Characteristics
 | **Runway** | **Dimensions(m)** | **True Bearing** | **Elevation** | **Slope** |
 |:----------:|:-----------------:|:----------------:|:-------------:|:---------:|
-|     15     |     3050 x 45     |        150       |      2126     |  -0.06%   |
-|     33     |     3050 x 45     |        330       |      2121     |  +0.06%   |
+|     15     |     3050 x 45     |        150       |       16      |  +0.04%   |
+|     33     |     3050 x 45     |        330       |       20      |  -0.04%   |
 
 ### Declared Distances
 | **Runway** | **TORA(m)** | **TODA(m)** | **ASDA(m)** | **LDA(m)** |
@@ -46,7 +46,7 @@ title: General Information
 
 |    **SOP Type**    | **Revision** |   **Changes**   |     **Prepared By**    | **Revised and Approved By** |
 |:------------------:|:------------:|:---------------:|:----------------------:|:---------------------------:|
-| **Delivery [DEL]** |    10/2026   |    Completed    |    Muhammad - ACCSA4   |    Ismail Hassan - ACCSA1   |
-|  **Ground [GND]**  |    10/2026   |    Completed    |    Muhammad - ACCSA4   |    Ismail Hassan - ACCSA1   |
-|   **Tower [TWR]**  |    10/2026   |    Completed    |    Muhammad - ACCSA4   |    Ismail Hassan - ACCSA1   |
+| **Delivery [DEL]** |    01/2026   | Initail Release |    Muhammad - ACCSA4   |    Ismail Hassan - ACCSA1   |
+|  **Ground [GND]**  |    01/2026   | Initail Release |    Muhammad - ACCSA4   |    Ismail Hassan - ACCSA1   |
+|   **Tower [TWR]**  |    01/2026   | Initail Release |    Muhammad - ACCSA4   |    Ismail Hassan - ACCSA1   |
 | **Approach [APP]** |      --      |        --       |           --           |              --             |
