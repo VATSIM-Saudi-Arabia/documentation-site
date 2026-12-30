@@ -30,7 +30,7 @@ The below procedures are considered as standard and no coordination is required 
 ### 3.1 Push-back Procedures
 Aircraft are issued pushback clearances by the SMC controlling the respective apron that the aircraft is parking at.
 
-Pushback direction is based primarily on aircraft location, runway configuration and the apron's flow directiom.
+Pushback direction is based primarily on aircraft location, runway configuration and the apron's flow direction.
 
 #### 3.1.1 Apron Flow Direction
 The apron's flow direction can be determined by examining the taxiway diagrams outlined in the [GND] Ground section of this aerodrome's SOP.
