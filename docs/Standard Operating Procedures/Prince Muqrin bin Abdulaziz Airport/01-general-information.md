@@ -46,7 +46,7 @@ title: General Information
 
 |    **SOP Type**    | **Revision** |   **Changes**   |     **Prepared By**    | **Revised and Approved By** |
 |:------------------:|:------------:|:---------------:|:----------------------:|:---------------------------:|
-| **Delivery [DEL]** |    01/2026   | Initial Release |    Shayan - SAUOPS   |    Ismail Hassan - ACCSA1   |
-|  **Ground [GND]**  |    01/2026   | Initial Release |    Shayan - SAUOPS   |    Ismail Hassan - ACCSA1   |
-|   **Tower [TWR]**  |    01/2026   | Initial Release |    Shayan - SAUOPS   |    Ismail Hassan - ACCSA1   |
+| **Delivery [DEL]** |    01/2027   | Initial Release |    Shayan - SAUOPS   |    Ismail Hassan - ACCSA1   |
+|  **Ground [GND]**  |    01/2027   | Initial Release |    Shayan - SAUOPS   |    Ismail Hassan - ACCSA1   |
+|   **Tower [TWR]**  |    01/2027   | Initial Release |    Shayan - SAUOPS   |    Ismail Hassan - ACCSA1   |
 | **Approach [APP]** |      --      |        --       |           --           |              --             |
